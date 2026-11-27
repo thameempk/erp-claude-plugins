@@ -2,7 +2,7 @@
   "mcpServers": {
     "erp": {
       "type": "http",
-      "url": "https://erp-reports.yourcompany.com/mcp",
+      "url": "https://localhost:49818/mcp",
       "headers": {
         "Authorization": "Bearer ${user_config.access_token}"
       }
