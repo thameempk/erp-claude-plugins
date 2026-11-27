@@ -1,0 +1,14 @@
+{
+  "name": "yourcompany-erp",
+  "owner": {
+    "name": "Your Company"
+  },
+  "description": "Claude plugins for Your Company ERP customers",
+  "plugins": [
+    {
+      "name": "erp-reports",
+      "source": "./erp-reports",
+      "description": "Ask questions about your ERP data in plain language and get reports."
+    }
+  ]
+}
